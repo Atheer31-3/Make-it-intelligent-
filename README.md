@@ -1,8 +1,8 @@
-# Wiqaa 📱
+# Wiqa 📱
 ![Beige Feminine Personal LinkedIn Banner](https://github.com/user-attachments/assets/1d729156-6dbe-4a56-8e8c-46c0d3b4c7b5)
 
 
-**Wiqaa** is an AI-powered mobile application designed to help people with food allergies shop safely. By scanning ingredient lists on food packaging, the app detects and highlights potential allergens, making grocery shopping faster, easier, and safer.
+**Wiqa** is an AI-powered mobile application designed to help people with food allergies shop safely. By scanning ingredient lists on food packaging, the app detects and highlights potential allergens, making grocery shopping faster, easier, and safer.
 
 ---
 
@@ -13,7 +13,7 @@ People with food allergies often face difficulties reading ingredient lists due 
 - Complex or scientific ingredient names
 - Time constraints while shopping
 
-**Wiqaa** solves this by providing a fast and intelligent way to scan ingredients and detect allergens using Artificial Intelligence.
+**Wiqa** solves this by providing a fast and intelligent way to scan ingredients and detect allergens using Artificial Intelligence.
 
 ---
 

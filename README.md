@@ -64,19 +64,21 @@ People with food allergies often face difficulties reading ingredient lists due 
   <img src="https://github.com/user-attachments/assets/bfd4b399-e134-4d52-84a2-0f49ed9b956b" alt="Image onbo2" width="200"/>
   <img src="https://github.com/user-attachments/assets/2064526a-7a33-4cfa-921e-11ba3eb6cca7" alt="Image onbo3" width="200"/>
 </p>
-----
+
+*********
 <p align="center">
   <img src="https://github.com/user-attachments/assets/906be910-c704-4ba9-a11f-9b5e314ffb8d" alt="Image 1" width="200"/>
   <img src="https://github.com/user-attachments/assets/095732c0-696e-44c7-9f9b-a872f5fd647e" alt="Image 2" width="200"/>
   <img src="https://github.com/user-attachments/assets/b5ee8b11-4878-40d3-88e4-233a9ed54f8a" alt="Image 3" width="200"/>
 </p>
 
+*********
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cbb83738-9e16-43a4-b2c2-d1f40a198754" alt="Image 4" width="200"/>
   <img src="https://github.com/user-attachments/assets/df155a7a-3a2e-421a-a7c0-0cad1279f04d" alt="Image 5" width="200"/>
 </p>
----
 
+---
 
 ## ✅ Current Status
 

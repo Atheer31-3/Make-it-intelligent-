@@ -106,7 +106,7 @@ https://testflight.apple.com/join/h4sxWtAr
 - [Atheer](https://github.com/Atheer31-3)
 - [Mona](https://github.com/monasaad)
 - [Raneam](https://github.com/ixranem7)
-- [Atheer Salem](https://github.com/Member4)
+- [Atheer Salem](https://github.com/Atheersn)
 - [Raghad](https://github.com/Member5)
 
 

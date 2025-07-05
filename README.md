@@ -34,16 +34,17 @@ People with food allergies often face difficulties reading ingredient lists due 
 - **CoreML** — AI model integration
 - **Vision Framework** — Text recognition from camera input
 - **Natural Language Processing (NLP)** — Text classification to detect allergens
-
+- **SwiftData Supabase for backend**
+- **MVVM Architecture**
 ---
 
 ## Tools <a name="tools"></a>
 * Figma
 * Xcode
 * Github
-* CreatMl
+* CreateMl
 * Vs code
-* cloudKit
+* Excel
 
 ---
 

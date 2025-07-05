@@ -97,14 +97,6 @@ https://testflight.apple.com/join/h4sxWtAr
 
 ---
 
-
-## 🤝 Team Number 17
-
-- Atheer
-- Mona
-- Raneam
-- Atheer Salem
-- Raghad
 ## 🤝 Team Number 17
 
 - [Atheer](https://github.com/Atheer31-3)

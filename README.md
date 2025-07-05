@@ -4,7 +4,7 @@
 
 **Wiqa** is an AI-powered mobile application designed to help people with food allergies shop safely. By scanning ingredient lists on food packaging, the app detects and highlights potential allergens, making grocery shopping faster, easier, and safer.
 
----
+
 
 ## 🚀 Project Overview
 
@@ -15,7 +15,7 @@ People with food allergies often face difficulties reading ingredient lists due 
 
 **Wiqa** solves this by providing a fast and intelligent way to scan ingredients and detect allergens using Artificial Intelligence.
 
----
+
 
 ## 🎯 Key Features
 
@@ -26,7 +26,7 @@ People with food allergies often face difficulties reading ingredient lists due 
 - 🔍 **User-Friendly Interface:** Simplified for quick actions during shopping.
 - 🧪 **TestFlight Ready:** Available for testing via TestFlight.
 
----
+
 
 ## 🔧 Tech Stack
 
@@ -36,7 +36,7 @@ People with food allergies often face difficulties reading ingredient lists due 
 - **Natural Language Processing (NLP)** — Text classification to detect allergens
 - **SwiftData Supabase for backend**
 - **MVVM Architecture**
----
+
 
 ## Tools <a name="tools"></a>
 * Figma
@@ -46,7 +46,7 @@ People with food allergies often face difficulties reading ingredient lists due 
 * Vs code
 * Excel
 
----
+
 
 ## 📱 How to Use
 
@@ -55,7 +55,8 @@ People with food allergies often face difficulties reading ingredient lists due 
 3. Scan the ingredient list on any food product.
 4. The app will automatically highlight ingredients that match your allergens.
 
----
+
+
 
 ## Design <a name="App-Design"></a>
 
@@ -78,26 +79,27 @@ People with food allergies often face difficulties reading ingredient lists due 
   <img src="https://github.com/user-attachments/assets/df155a7a-3a2e-421a-a7c0-0cad1279f04d" alt="Image 5" width="200"/>
 </p>
 
----
+
+
 
 ## ✅ Current Status
 
 🔬 In testing phase (TestFlight)  
 
 
----
+
 
 ## 🔗 Try it on TestFlight
 https://testflight.apple.com/join/h4sxWtAr
 
----
+
 
 ## 📌 Future Improvements
 
 - Arabic and multi-language support
 - Dark mode
 
----
+
 
 ## 🤝 Team Number 17
 
